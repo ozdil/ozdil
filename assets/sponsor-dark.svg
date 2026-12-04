@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="78" viewBox="0 0 880 78" role="img" aria-label="Support Ozan Özdil on GitHub Sponsors">
+  <defs>
+    <linearGradient id="sp-bg-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0e0f11"/>
+      <stop offset="100%" stop-color="#181a20"/>
+    </linearGradient>
+    <linearGradient id="sp-rail-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef0f4"/>
+      <stop offset="100%" stop-color="#a6acb8" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="sp-btn-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#272a33"/>
+      <stop offset="100%" stop-color="#1a1c22"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="77" rx="12" fill="url(#sp-bg-dark)" stroke="#272a31" stroke-width="1"/>
+  <rect x="1.5" y="16" width="3" height="46" rx="1.5" fill="url(#sp-rail-dark)"/>
+
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#f5f6f8">Independent, ad-free, tracker-free open source</text>
+  <text x="28" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#8a8f99">Sponsorship funds hosting, CI builds, Linux test hardware, and TotalDrop&#39;s independent security audit.</text>
+
+  <rect x="684" y="21" width="168" height="36" rx="8" fill="url(#sp-btn-dark)" stroke="#4a4f5c" stroke-width="1"/>
+  <text x="768" y="43" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#f5f6f8">Sponsor @ozdil -&gt;</text>
+</svg>

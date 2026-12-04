@@ -1,130 +1,124 @@
-## Ozan Özdil
-
-Developer and photographer based in Kastamonu, Türkiye. I build native Linux tools for the [Omarchy](https://omarchy.org) desktop (Arch Linux, Hyprland, Quickshell) in Rust and QML, coordinate open-source work at Kastamonu Municipality, and document the architecture and landscapes of the Western Black Sea region on a Fujifilm GFX medium-format camera.
-
-[ozanozdil.com](https://ozanozdil.com) · [FOSSWire](https://fosswire.org) · [X](https://x.com/ozanozdil) · [TikTok](https://www.tiktok.com/@ozanozdil) · [Hugging Face](https://huggingface.co/ozanozdil) · [ozan@pm.me](mailto:ozan@pm.me)
-
-**Developer programs:** Microsoft Windows developer account (active). Apple Developer Program and Nintendo Developer Portal applications are under review.
-
-### Featured
-
 <div align="center">
 
-<a href="https://totaldrop.app">
+<a href="https://ozanozdil.com">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/totaldrop-app/totaldrop/main/docs/assets/lockup-dark.svg">
-  <img src="https://raw.githubusercontent.com/totaldrop-app/totaldrop/main/docs/assets/lockup-light.svg" alt="TotalDrop" width="260">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img src="./assets/hero-dark.svg" alt="Ozan Özdil — Linux, Open Source, Medium Format Photography" width="100%">
 </picture>
 </a>
 
-**Any file, to anyone, anywhere.**<br>
-Free and open source. End-to-end encrypted. No email, no phone number, no account.
+<br>
 
-<a href="https://totaldrop.app"><img src="https://raw.githubusercontent.com/totaldrop-app/totaldrop/main/docs/assets/linux.png" alt="The TotalDrop Linux app on Omarchy, in the desktop's own colours, fonts and icons" width="560"></a>
+**[ozanozdil.com](https://ozanozdil.com)** &nbsp;·&nbsp; **[totaldrop.app](https://totaldrop.app)** &nbsp;·&nbsp; **[fosswire.org](https://fosswire.org)** &nbsp;·&nbsp; [X](https://x.com/ozanozdil) &nbsp;·&nbsp; [TikTok](https://www.tiktok.com/@ozanozdil) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/ozanozdil) &nbsp;·&nbsp; [GitHub Sponsors](https://github.com/sponsors/ozdil) &nbsp;·&nbsp; [ozan@pm.me](mailto:ozan@pm.me)
 
 </div>
 
-Pick files, get a short code like `7-harbor-rocket`, read it out or show the QR code. The other person types it in and the files arrive, straight from device to device. Both screens show the same four words before anything moves, so you can check that nobody is in between.
+---
 
-- **Encryption you can check:** CPace turns the short code into a strong key, then QUIC with Noise XXpsk3 and ML-KEM-768, which is designed to hold up against future quantum computers. Files are encrypted and authenticated chunk by chunk.
-- **Nothing to sign up for:** the rendezvous server only introduces the two devices and keeps no logs. When a firewall blocks a direct link, a relay carries traffic it cannot read.
-- **Native on each system:** the Linux app is Qt 6 on Wayland and follows KDE Plasma, Hyprland and Omarchy themes live. 35 interface languages.
-- **Open and funded by donations:** Rust libraries under MIT/Apache-2.0, apps under GPL-3.0, servers under AGPL-3.0. Every package is built by CI from a tagged commit.
+### Flagship Projects
 
-| Linux | Android | Command line | Windows, macOS, iOS |
-| :--- | :--- | :--- | :--- |
-| 0.3.0-beta.5 · Arch, Debian/Ubuntu, Fedora · x86-64 and ARM64 | 0.3.0-beta.6 · closed beta | `cargo install` · Linux, macOS, Windows | planned |
-
-**[totaldrop.app](https://totaldrop.app)** · [Download](https://totaldrop.app/download/) · [Source](https://github.com/totaldrop-app/totaldrop) · [Roadmap](https://totaldrop.app/roadmap/) · [Donate](https://totaldrop.app/donate/)
-
-> TotalDrop is in beta and has not had an independent security review yet. Donations pay for that review before 1.0.
-
-<br>
+<p align="center">
+  <a href="https://totaldrop.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-totaldrop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-totaldrop-light.svg"><img src="./assets/card-totaldrop-dark.svg" alt="TotalDrop — Post-quantum E2EE file transfer" width="32.4%"></picture></a>
+  <a href="https://github.com/ozdil/omarchy-omastudio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-omastudio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-omastudio-light.svg"><img src="./assets/card-omastudio-dark.svg" alt="OmaStudio — 16-bit medium-format RAW editor" width="32.4%"></picture></a>
+  <a href="https://fosswire.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fosswire-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-fosswire-light.svg"><img src="./assets/card-fosswire-dark.svg" alt="FOSSWire — Open-source and hardware newswire" width="32.4%"></picture></a>
+</p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### [FOSSWire](https://fosswire.org)
+#### [TotalDrop](https://totaldrop.app)
 
-The open source newswire: Linux, open hardware, RISC-V and security news taken straight from upstream sources. No ads, no trackers. Every item has a short takeaway and a tag, and the front page can be ranked by trending, weekly, monthly or all time.
+<a href="https://totaldrop.app"><img src="https://raw.githubusercontent.com/totaldrop-app/totaldrop/main/docs/assets/linux.png" alt="TotalDrop native Qt 6 client on Omarchy Linux" width="100%"></a>
 
-Reads in a terminal too:
+Send any file device to device using a short code (`7-harbor-rocket`) or QR — no account, no email, no tracking. Secured end to end with **CPace**, **Noise XXpsk3**, and post-quantum **ML-KEM-768**, backed by Tamarin Prover formal models (6 models, 61 lemmas) across 11 modular repositories and 53 sub-platform targets in 35 languages.
 
-```sh
-curl https://fosswire.org
-```
+**[totaldrop.app](https://totaldrop.app)** · [Download](https://totaldrop.app/download/) · [Ecosystem](https://github.com/totaldrop-app) · [Roadmap](https://totaldrop.app/roadmap/) · [Donate](https://totaldrop.app/donate/)
 
-Astro · TypeScript · Cloudflare · [Omarchy top bar widget](https://github.com/ozdil/omarchy-fosswire)
+<sub>Linux <!-- rel:totaldrop_linux --><code>0.3.0-beta.7</code><!-- /rel:totaldrop_linux --> · Beta pending a donation-funded security audit.</sub>
 
 </td>
 <td width="50%" valign="top">
 
 #### [OmaStudio](https://github.com/ozdil/omarchy-omastudio)
 
-<a href="https://github.com/ozdil/omarchy-omastudio"><img src="https://raw.githubusercontent.com/ozdil/omarchy-omastudio/master/docs/images/main-essentials.webp" alt="OmaStudio editing a Fujifilm GFX 50R photo"></a>
+<a href="https://github.com/ozdil/omarchy-omastudio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ozdil/omarchy-omastudio/master/docs/images/main-essentials.webp"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ozdil/omarchy-omastudio/master/docs/images/theme-catppuccin-latte.webp"><img src="https://raw.githubusercontent.com/ozdil/omarchy-omastudio/master/docs/images/main-essentials.webp" alt="OmaStudio editing a medium-format RAW photograph on Omarchy Linux" width="100%"></picture></a>
 
-Non-destructive RAW editor for Omarchy Linux with its own Rust engine and a 16-bit pipeline from sensor to export. Dedicated support for Fujifilm GFX and X, Hasselblad, Phase One, Leaf, Mamiya and Pentax 645; Fujifilm photos open with the film recipe they were shot with.
+Non-destructive 16-bit medium-format RAW editor for Omarchy Linux (`x86_64` and `ARM64`) powered by a custom **Rust + zero-copy Vulkan** engine and native Qt 6 Wayland UI. Built for Fujifilm GFX/X (preserving in-camera film recipes), Hasselblad, Phase One, Leaf, Mamiya, and Pentax 645 with 10-bit HDR, local AI masks, and MCP automation.
 
-Rust · Qt 6 / QML · Vulkan · v3.2.1 · MIT
+**[Live Showcase](https://ozdil.github.io/omarchy-omastudio/)** · [Source](https://github.com/ozdil/omarchy-omastudio) · [Releases](https://github.com/ozdil/omarchy-omastudio/releases/latest) · [Docs](https://github.com/ozdil/omarchy-omastudio/blob/master/docs/README.md)
+
+<sub>Release <!-- rel:omastudio --><code>v3.4.0</code><!-- /rel:omastudio --> · 50 interface languages (4 RTL) · MIT License.</sub>
 
 </td>
 </tr>
 </table>
 
-### More applications
-
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| [PolyCodex](https://github.com/ozdil/polycodex) | Translates PDFs while keeping layout, images and tables; runs on local Ollama models | Rust |
-| [QuickNews](https://github.com/ozdil/quicknews) | Ad-free, text-first RSS/Atom reader with optional local AI summaries | Rust |
-| [DeckOpt](https://github.com/ozdil/deckopt) | Suggests per-game TDP and GPU clock settings for the Steam Deck within safe hardware limits | Python |
-| [OmaStat](https://github.com/ozdil/omastat) | Collects and visualises Linux hardware and system measurements | HTML, JS |
-
-### Omarchy desktop components
-
-| Project | What it does |
-| :--- | :--- |
-| [Security Sentinel](https://github.com/ozdil/omarchy-security-sentinel) | Security panel for USB device control, CVE and DNS-leak checks |
-| [NetRadar](https://github.com/ozdil/omarchy-netradar) | Local network scanner that needs no root; vendor lookup and ping |
-| [OmaNotes](https://github.com/ozdil/omarchy-omanotes) | End-to-end encrypted notes synced through Git or Google Drive |
-| [OmaBlock](https://github.com/ozdil/omarchy-omablock) | System-wide ad and tracker blocker |
-| [OmaRSS](https://github.com/ozdil/omarchy-omarss) | RSS/Atom reader and notification centre |
-| [OmaRank](https://github.com/ozdil/omarchy-omarank) | Hardware and kernel benchmark tool |
-| [Git Radar](https://github.com/ozdil/omarchy-git-radar) | Status panel for several Git repositories |
-| [Plugin Craft](https://github.com/ozdil/omarchy-plugin-craft) | Plugin manager for Omarchy |
-| [FOSSWire for Omarchy](https://github.com/ozdil/omarchy-fosswire) | FOSSWire headlines in the Omarchy top bar |
-
-Themes: [Türkiye](https://github.com/ozdil/omarchy-turkiye-theme) · [İstanbul](https://github.com/ozdil/omarchy-istanbul-theme) · [Ankara](https://github.com/ozdil/omarchy-ankara-theme) · [Steam Machine](https://github.com/ozdil/omarchy-steammachine-theme) · [Neuramancer](https://github.com/ozdil/omarchy-neuramancer-theme) · [Monotone](https://github.com/ozdil/omarchy-monotone-theme)
-
-### Web and public sector
-
-- [Kastamonu Smart City Platform](https://github.com/Kastamonu-Belediye-Baskanligi/kastamonu-akilli-sehir-platformu): digital archive and open-data platform for Kastamonu Municipality.
-- [ozanozdil.com](https://ozanozdil.com): personal site with technical writing in Turkish and a photo gallery. Astro on Cloudflare Workers.
-
-### Supporting the work
-
-Everything listed above is free and open source. If a tool saves you time, you can support its maintenance through [GitHub Sponsors](https://github.com/sponsors/ozdil).
+> **[FOSSWire](https://fosswire.org)** — Ad-free, tracker-free newswire for Linux, open hardware, RISC-V, and security from upstream sources. Read on the web, in the Omarchy top bar via [omarchy-fosswire](https://github.com/ozdil/omarchy-fosswire) (17 UI languages), or in any terminal: `curl https://fosswire.org`
 
 ---
 
-<details>
-<summary><b>Türkçe</b></summary>
+### Engineering Pulse
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg">
+  <img src="./assets/telemetry-dark.svg" alt="16-week GitHub shipping cadence and public codebase language profile" width="100%">
+</picture>
+</div>
+
+---
+
+### Omarchy Native Suite & Tools
+
+| Project | Focus | Stack | Latest |
+| :--- | :--- | :--- | :--- |
+| **[Security Sentinel](https://github.com/ozdil/omarchy-security-sentinel)** | Unified host security panel: BadUSB hardware guard, kernel integrity auditor, CVE & DNS-leak monitor | `Rust / QML` | <!-- rel:security_sentinel -->`v1.4.0`<!-- /rel:security_sentinel --> |
+| **[OmaBlock](https://github.com/ozdil/omarchy-omablock)** | Zero-latency system-wide ad/tracker blocker, DNS/hosts shield, and Chromium Shield Bridge | `Rust` | <!-- rel:omablock -->`v1.5.0`<!-- /rel:omablock --> |
+| **[OmaNotes](https://github.com/ozdil/omarchy-omanotes)** | Zero-knowledge E2EE notes with Argon2id v2 KDF, checklists, and Git / Google Drive sync | `Rust` | <!-- rel:omanotes -->`v1.4.0`<!-- /rel:omanotes --> |
+| **[QuickNews](https://github.com/ozdil/quicknews)** | Ad-free, text-first RSS/Atom reader with feed discovery and optional local AI summaries | `Rust` | <!-- rel:quicknews -->`v0.2.3`<!-- /rel:quicknews --> |
+| **[OmaRank](https://github.com/ozdil/omarchy-omarank)** & **[OmaStat](https://github.com/ozdil/omastat)** | Hardware/kernel benchmark suite, telemetry profiler, and privacy-preserving community survey hub | `Rust / JS` | <!-- rel:omarank -->`v1.2.0`<!-- /rel:omarank --> |
+| **[NetRadar](https://github.com/ozdil/omarchy-netradar)** | Rootless RFC 1918 local network scanner, ARP/ICMP radar, vendor lookup, and service launcher | `QML` | `active` |
+| **[FOSSWire for Omarchy](https://github.com/ozdil/omarchy-fosswire)** | Live FOSSWire headlines and takeaways in the Omarchy top bar (17 interface languages) | `QML` | `active` |
+| **[OmaRSS](https://github.com/ozdil/omarchy-omarss)** · **[Git Radar](https://github.com/ozdil/omarchy-git-radar)** · **[Plugin Craft](https://github.com/ozdil/omarchy-plugin-craft)** | Native RSS notification center, multi-repo git pulse panel, and Omarchy plugin hub | `QML` | `active` |
+| **[DeckOpt](https://github.com/ozdil/deckopt)** | Autonomous per-game TDP and GPU clock tuning within safe thermal limits for Steam Deck | `Python` | `alpha` |
+
+**Omarchy Themes:** [Türkiye](https://github.com/ozdil/omarchy-turkiye-theme) · [İstanbul](https://github.com/ozdil/omarchy-istanbul-theme) · [Ankara](https://github.com/ozdil/omarchy-ankara-theme) · [Steam Machine](https://github.com/ozdil/omarchy-steammachine-theme) · [Neuramancer](https://github.com/ozdil/omarchy-neuramancer-theme) · [Monotone](https://github.com/ozdil/omarchy-monotone-theme)
+
+---
+
+### Public Sector & Writing
+
+- **[Kastamonu Municipality (`@Kastamonu-Belediye-Baskanligi`)](https://github.com/Kastamonu-Belediye-Baskanligi)** — Coordinating municipal open-source software, sovereign digital archiving, and smart-city engineering in Kastamonu.
+- **[ozanozdil.com](https://ozanozdil.com)** — Technical notes in Turkish on Linux, security, and hardware alongside Fujifilm GFX medium-format photography of the Western Black Sea. Built with Astro on Cloudflare Workers.
+
+---
+
+<div align="center">
+<a href="https://github.com/sponsors/ozdil">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sponsor-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sponsor-light.svg">
+  <img src="./assets/sponsor-dark.svg" alt="Sponsor Ozan Özdil on GitHub Sponsors" width="100%">
+</picture>
+</a>
+</div>
 
 <br>
 
-Kastamonu'da yaşayan bir geliştirici ve fotoğrafçıyım. Arch Linux tabanlı [Omarchy](https://omarchy.org) masaüstü için Rust ve QML ile yerel araçlar geliştiriyor, Kastamonu Belediyesinde açık kaynak çalışmalarını koordine ediyor, Fujifilm GFX orta format fotoğraf makinesiyle Batı Karadeniz'in ahşap mimarisini ve doğasını belgeliyorum.
+<details>
+<summary><b>Türkçe özet</b></summary>
 
-Öne çıkan projeler:
+<br>
 
-- [TotalDrop](https://totaldrop.app): her dosyayı herkese, her yere gönderir. Kısa bir kodla, uçtan uca şifreli ve hesap açmadan. Ücretsiz, açık kaynak ve bağışla ayakta duruyor. Linux ve Android için beta sürümde.
-- [FOSSWire](https://fosswire.org): Linux, açık donanım, RISC-V ve güvenlik haberlerini doğrudan kaynağından veren, reklamsız ve izleyicisiz açık kaynak haber sitesi.
-- [OmaStudio](https://github.com/ozdil/omarchy-omastudio): Omarchy Linux için kendi Rust motoruyla çalışan, 16 bit orta format RAW düzenleyicisi.
+Kastamonu'da yaşayan bir geliştirici ve fotoğrafçıyım. Arch Linux tabanlı [Omarchy](https://omarchy.org) masaüstü için Rust ve Qt 6 / QML ile yerel uygulamalar geliştiriyor, [Kastamonu Belediyesi](https://github.com/Kastamonu-Belediye-Baskanligi) bünyesindeki açık kaynak çalışmalarını koordine ediyor ve Fujifilm GFX orta format fotoğraf makinesiyle Batı Karadeniz'in tarihî ahşap mimarisini ve doğasını belgeliyorum.
 
-Diğerleri: sayfa düzenini koruyarak PDF çeviren [PolyCodex](https://github.com/ozdil/polycodex) ve reklamsız haber okuyucusu [QuickNews](https://github.com/ozdil/quicknews). Türkçe teknik yazılarım ve fotoğraf albümlerim [ozanozdil.com](https://ozanozdil.com) adresinde.
+- **[TotalDrop](https://totaldrop.app):** Kısa bir kodla, hesap açmadan, cihazdan cihaza uçtan uca kuantum sonrası şifreli (`CPace` + `Noise XXpsk3` + `ML-KEM-768`) dosya aktarımı. Ücretsiz, açık kaynak ve bağışlarla destekleniyor.
+- **[OmaStudio](https://github.com/ozdil/omarchy-omastudio):** Kendi Rust + Vulkan motoruyla çalışan, 16-bit orta format RAW fotoğraf düzenleyicisi (`x86_64` ve `ARM64`, 10-bit HDR, 50 dil, yerel yapay zekâ ve MCP desteği).
+- **[FOSSWire](https://fosswire.org):** Linux, açık donanım, RISC-V ve güvenlik haberlerini doğrudan kaynağından sunan, reklamsız ve izleyicisiz açık kaynak haber akışı (`curl https://fosswire.org`).
 
-Geliştirici programları: Microsoft Windows geliştirici hesabım onaylandı. Apple Developer Program ve Nintendo Developer Portal başvurularım değerlendirmede.
-
-Projelerin hepsi ücretsiz ve açık kaynaktır. İşinize yaradıysa [GitHub Sponsors](https://github.com/sponsors/ozdil) üzerinden bakımına destek olabilirsiniz. İletişim: [ozan@pm.me](mailto:ozan@pm.me)
+Türkçe teknik yazılarım ve orta format fotoğraf albümlerim [ozanozdil.com](https://ozanozdil.com) adresinde. Tüm projeler ücretsiz ve açık kaynaktır; [GitHub Sponsors](https://github.com/sponsors/ozdil) üzerinden bakımlarına destek olabilirsiniz. İletişim: [ozan@pm.me](mailto:ozan@pm.me)
 
 </details>

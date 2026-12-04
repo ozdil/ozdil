@@ -1,0 +1,52 @@
+{
+  "active_public_repos": 22,
+  "languages": [
+    {
+      "name": "Rust",
+      "pct": 53.2
+    },
+    {
+      "name": "QML",
+      "pct": 27.1
+    },
+    {
+      "name": "Python",
+      "pct": 9.7
+    },
+    {
+      "name": "Other",
+      "pct": 10.0
+    }
+  ],
+  "releases": {
+    "omablock": "v1.5.0",
+    "omanotes": "v1.4.0",
+    "omarank": "v1.2.0",
+    "omastudio": "v3.4.0",
+    "quicknews": "v0.2.3",
+    "security_sentinel": "v1.4.0",
+    "totaldrop_linux": "0.3.0-beta.7"
+  },
+  "total_commits": 2565,
+  "total_contributions": 3952,
+  "total_prs": 831,
+  "updated_utc": "2026-12-04",
+  "weekly_16": [
+    0,
+    1,
+    117,
+    243,
+    189,
+    100,
+    275,
+    204,
+    407,
+    395,
+    739,
+    285,
+    244,
+    256,
+    226,
+    271
+  ]
+}

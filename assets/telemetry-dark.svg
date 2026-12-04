@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="184" viewBox="0 0 880 184" role="img" aria-label="Live GitHub engineering pulse and public codebase profile">
+  <defs>
+    <linearGradient id="tel-bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e0f11"/>
+      <stop offset="55%" stop-color="#131519"/>
+      <stop offset="100%" stop-color="#17191e"/>
+    </linearGradient>
+    <linearGradient id="bar-std-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f5f7"/>
+      <stop offset="100%" stop-color="#686d78"/>
+    </linearGradient>
+    <linearGradient id="bar-peak-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#9ca2ae"/>
+    </linearGradient>
+    <clipPath id="lang-bar-dark">
+      <rect x="524" y="52" width="326" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="183" rx="14" fill="url(#tel-bg-dark)" stroke="#272a31" stroke-width="1"/>
+
+  <!-- Left panel: 16-week contribution cadence -->
+  <text x="30" y="29" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#8a8f99">16-WEEK SHIPPING CADENCE</text>
+  <text x="469" y="29" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1" fill="#f5f6f8">PEAK 739 / WK</text>
+
+  <text x="30" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.6" fill="#f5f6f8">3,952<tspan dx="8" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0" fill="#8a8f99">contributions / 12m</tspan></text>
+  <text x="469" y="59" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#c4c7ce">2,565 commits · 831 PRs</text>
+
+  <!-- Subtle histogram reference lines -->
+  <line x1="30" y1="84" x2="469" y2="84" stroke="#20232a" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="30" y1="115" x2="469" y2="115" stroke="#20232a" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="30" y1="146" x2="469" y2="146" stroke="#3a3e48" stroke-width="1"/>
+
+  <g>
+    <rect x="30" y="143" width="19" height="3" rx="3" fill="#5b606b" fill-opacity="0.28"/>
+    <rect x="58" y="140" width="19" height="6" rx="3" fill="url(#bar-std-dark)" fill-opacity="0.42"/>
+    <rect x="86" y="136" width="19" height="10" rx="3" fill="url(#bar-std-dark)" fill-opacity="0.5"/>
+    <rect x="114" y="126" width="19" height="20" rx="3" fill="url(#bar-std-dark)" fill-opacity="0.58"/>
+    <rect x="142" y="130" width="19" height="16" rx="3" fill="url(#bar-std-dark)" fill-opacity="0.54"/>
+    <rect x="170" y="138" width="19" height="8" rx="3" fill="url(#bar-std-dark)" fill-opacity="0.48"/>
+    <rect x="198" y="123" width="19" height="23" rx="3" fill="url(#bar-std-dark)" fill-opacity="0.6"/>
+    <rect x="226" y="129" width="19" height="17" rx="3" fill="url(#bar-std-dark)" fill-opacity="0.55"/>
+    <rect x="254" y="112" width="19" height="34" rx="3" fill="url(#bar-std-dark)" fill-opacity="0.68"/>
+    <rect x="282" y="113" width="19" height="33" rx="3" fill="url(#bar-std-dark)" fill-opacity="0.68"/>
+    <rect x="310" y="84" width="19" height="62" rx="3" fill="url(#bar-peak-dark)" fill-opacity="1.0"/>
+    <rect x="338" y="122" width="19" height="24" rx="3" fill="url(#bar-std-dark)" fill-opacity="0.61"/>
+    <rect x="366" y="126" width="19" height="20" rx="3" fill="url(#bar-std-dark)" fill-opacity="0.58"/>
+    <rect x="394" y="125" width="19" height="21" rx="3" fill="url(#bar-std-dark)" fill-opacity="0.59"/>
+    <rect x="422" y="127" width="19" height="19" rx="3" fill="url(#bar-std-dark)" fill-opacity="0.57"/>
+    <rect x="450" y="123" width="19" height="23" rx="3" fill="url(#bar-peak-dark)" fill-opacity="1.0"/>
+  </g>
+
+  <text x="30" y="165" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="1" fill="#8a8f99">16 WEEKS AGO</text>
+  <text x="250" y="165" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="1" fill="#5b606b">PUBLIC GITHUB ACTIVITY</text>
+  <text x="469" y="165" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="1" fill="#8a8f99">THIS WEEK</text>
+
+  <!-- Vertical divider -->
+  <line x1="498" y1="22" x2="498" y2="162" stroke="#272a31" stroke-width="1"/>
+
+  <!-- Right panel: Public codebase profile -->
+  <text x="524" y="29" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#8a8f99">PUBLIC CODEBASE</text>
+  <text x="850" y="29" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1" fill="#8a8f99">22 ACTIVE REPOS</text>
+
+  <rect x="524" y="52" width="326" height="10" rx="5" fill="#1f2229"/>
+  <g clip-path="url(#lang-bar-dark)">
+      <rect x="524.0" y="52" width="173.4" height="10" fill="#f2f3f5"/>
+      <rect x="697.4" y="52" width="88.3" height="10" fill="#a7acb6"/>
+      <line x1="697.4" y1="52" x2="697.4" y2="62" stroke="#0e0f11" stroke-width="2"/>
+      <rect x="785.8" y="52" width="31.6" height="10" fill="#6d727d"/>
+      <line x1="785.8" y1="52" x2="785.8" y2="62" stroke="#0e0f11" stroke-width="2"/>
+      <rect x="817.4" y="52" width="32.6" height="10" fill="#424650"/>
+      <line x1="817.4" y1="52" x2="817.4" y2="62" stroke="#0e0f11" stroke-width="2"/>
+  </g>
+
+  <circle cx="528" cy="90.5" r="4" fill="#f2f3f5" stroke="#3a3e48" stroke-width="0.6"/><text x="539" y="94" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#c4c7ce">Rust</text><text x="676" y="94" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f5f6f8">53.2%</text>
+  <circle cx="702" cy="90.5" r="4" fill="#a7acb6" stroke="#3a3e48" stroke-width="0.6"/><text x="713" y="94" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#c4c7ce">QML</text><text x="850" y="94" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f5f6f8">27.1%</text>
+  <circle cx="528" cy="118.5" r="4" fill="#6d727d" stroke="#3a3e48" stroke-width="0.6"/><text x="539" y="122" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#c4c7ce">Python</text><text x="676" y="122" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f5f6f8">9.7%</text>
+  <circle cx="702" cy="118.5" r="4" fill="#424650" stroke="#3a3e48" stroke-width="0.6"/><text x="713" y="122" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#c4c7ce">Other</text><text x="850" y="122" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f5f6f8">10.0%</text>
+
+  <line x1="524" y1="144" x2="850" y2="144" stroke="#272a31" stroke-width="1"/>
+  <text x="524" y="165" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.8" fill="#8a8f99">ORGS: totaldrop-app · Kastamonu</text>
+  <text x="850" y="165" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.8" fill="#5b606b">SYNC 2026-12-04</text>
+</svg>
