@@ -33,22 +33,22 @@
   <line x1="30" y1="146" x2="469" y2="146" stroke="#bebec2" stroke-width="1"/>
 
   <g>
-    <rect x="30" y="143" width="19" height="3" rx="3" fill="#8c8f97" fill-opacity="0.28"/>
-    <rect x="58" y="140" width="19" height="6" rx="3" fill="url(#bar-std-light)" fill-opacity="0.42"/>
-    <rect x="86" y="136" width="19" height="10" rx="3" fill="url(#bar-std-light)" fill-opacity="0.5"/>
-    <rect x="114" y="126" width="19" height="20" rx="3" fill="url(#bar-std-light)" fill-opacity="0.58"/>
-    <rect x="142" y="130" width="19" height="16" rx="3" fill="url(#bar-std-light)" fill-opacity="0.54"/>
-    <rect x="170" y="138" width="19" height="8" rx="3" fill="url(#bar-std-light)" fill-opacity="0.48"/>
-    <rect x="198" y="123" width="19" height="23" rx="3" fill="url(#bar-std-light)" fill-opacity="0.6"/>
-    <rect x="226" y="129" width="19" height="17" rx="3" fill="url(#bar-std-light)" fill-opacity="0.55"/>
-    <rect x="254" y="112" width="19" height="34" rx="3" fill="url(#bar-std-light)" fill-opacity="0.68"/>
-    <rect x="282" y="113" width="19" height="33" rx="3" fill="url(#bar-std-light)" fill-opacity="0.68"/>
-    <rect x="310" y="84" width="19" height="62" rx="3" fill="url(#bar-peak-light)" fill-opacity="1.0"/>
-    <rect x="338" y="122" width="19" height="24" rx="3" fill="url(#bar-std-light)" fill-opacity="0.61"/>
-    <rect x="366" y="126" width="19" height="20" rx="3" fill="url(#bar-std-light)" fill-opacity="0.58"/>
-    <rect x="394" y="124" width="19" height="22" rx="3" fill="url(#bar-std-light)" fill-opacity="0.59"/>
-    <rect x="422" y="127" width="19" height="19" rx="3" fill="url(#bar-std-light)" fill-opacity="0.57"/>
-    <rect x="450" y="122" width="19" height="24" rx="3" fill="url(#bar-peak-light)" fill-opacity="1.0"/>
+    <rect x="30" y="140" width="19" height="6" rx="3" fill="url(#bar-std-light)" fill-opacity="0.42"/>
+    <rect x="58" y="136" width="19" height="10" rx="3" fill="url(#bar-std-light)" fill-opacity="0.5"/>
+    <rect x="86" y="126" width="19" height="20" rx="3" fill="url(#bar-std-light)" fill-opacity="0.58"/>
+    <rect x="114" y="130" width="19" height="16" rx="3" fill="url(#bar-std-light)" fill-opacity="0.54"/>
+    <rect x="142" y="138" width="19" height="8" rx="3" fill="url(#bar-std-light)" fill-opacity="0.48"/>
+    <rect x="170" y="123" width="19" height="23" rx="3" fill="url(#bar-std-light)" fill-opacity="0.6"/>
+    <rect x="198" y="129" width="19" height="17" rx="3" fill="url(#bar-std-light)" fill-opacity="0.55"/>
+    <rect x="226" y="112" width="19" height="34" rx="3" fill="url(#bar-std-light)" fill-opacity="0.68"/>
+    <rect x="254" y="113" width="19" height="33" rx="3" fill="url(#bar-std-light)" fill-opacity="0.68"/>
+    <rect x="282" y="84" width="19" height="62" rx="3" fill="url(#bar-peak-light)" fill-opacity="1.0"/>
+    <rect x="310" y="122" width="19" height="24" rx="3" fill="url(#bar-std-light)" fill-opacity="0.61"/>
+    <rect x="338" y="126" width="19" height="20" rx="3" fill="url(#bar-std-light)" fill-opacity="0.58"/>
+    <rect x="366" y="124" width="19" height="22" rx="3" fill="url(#bar-std-light)" fill-opacity="0.59"/>
+    <rect x="394" y="127" width="19" height="19" rx="3" fill="url(#bar-std-light)" fill-opacity="0.57"/>
+    <rect x="422" y="122" width="19" height="24" rx="3" fill="url(#bar-std-light)" fill-opacity="0.61"/>
+    <rect x="450" y="143" width="19" height="3" rx="3" fill="#8c8f97" fill-opacity="0.28"/>
   </g>
 
   <text x="30" y="165" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="1" fill="#60636b">16 WEEKS AGO</text>
@@ -80,5 +80,5 @@
 
   <line x1="524" y1="144" x2="850" y2="144" stroke="#dcdcd9" stroke-width="1"/>
   <text x="524" y="165" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.8" fill="#60636b">ORGS: totaldrop-app · Kastamonu</text>
-  <text x="850" y="165" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.8" fill="#8c8f97">SYNC 2026-12-05</text>
+  <text x="850" y="165" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.8" fill="#8c8f97">SYNC 2026-12-06</text>
 </svg>
