@@ -49,7 +49,7 @@ Non-destructive 16-bit medium-format RAW editor for Omarchy Linux (`x86_64` and 
 
 **[Live Showcase](https://ozdil.github.io/omarchy-omastudio/)** · [Source](https://github.com/ozdil/omarchy-omastudio) · [Releases](https://github.com/ozdil/omarchy-omastudio/releases/latest) · [Docs](https://github.com/ozdil/omarchy-omastudio/blob/master/docs/README.md)
 
-<sub>Release <!-- rel:omastudio --><code>v3.4.0</code><!-- /rel:omastudio --> · 50 interface languages (4 RTL) · MIT License.</sub>
+<sub>Release <!-- rel:omastudio --><code>v3.4.1</code><!-- /rel:omastudio --> · 50 interface languages (4 RTL) · MIT License.</sub>
 
 </td>
 </tr>

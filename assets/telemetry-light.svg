@@ -24,8 +24,8 @@
   <text x="30" y="29" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#60636b">16-WEEK SHIPPING CADENCE</text>
   <text x="469" y="29" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1" fill="#111113">PEAK 739 / WK</text>
 
-  <text x="30" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.6" fill="#111113">3,966<tspan dx="8" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0" fill="#60636b">contributions / 12m</tspan></text>
-  <text x="469" y="59" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#323439">1,107 commits · 598 PRs</text>
+  <text x="30" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.6" fill="#111113">4,187<tspan dx="8" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0" fill="#60636b">contributions / 12m</tspan></text>
+  <text x="469" y="59" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#323439">1,191 commits · 669 PRs</text>
 
   <!-- Subtle histogram reference lines -->
   <line x1="30" y1="84" x2="469" y2="84" stroke="#e5e5e2" stroke-width="1" stroke-dasharray="2 4"/>
@@ -44,11 +44,11 @@
     <rect x="254" y="113" width="19" height="33" rx="3" fill="url(#bar-std-light)" fill-opacity="0.68"/>
     <rect x="282" y="84" width="19" height="62" rx="3" fill="url(#bar-peak-light)" fill-opacity="1.0"/>
     <rect x="310" y="122" width="19" height="24" rx="3" fill="url(#bar-std-light)" fill-opacity="0.61"/>
-    <rect x="338" y="126" width="19" height="20" rx="3" fill="url(#bar-std-light)" fill-opacity="0.58"/>
-    <rect x="366" y="124" width="19" height="22" rx="3" fill="url(#bar-std-light)" fill-opacity="0.59"/>
-    <rect x="394" y="127" width="19" height="19" rx="3" fill="url(#bar-std-light)" fill-opacity="0.57"/>
-    <rect x="422" y="122" width="19" height="24" rx="3" fill="url(#bar-std-light)" fill-opacity="0.61"/>
-    <rect x="450" y="143" width="19" height="3" rx="3" fill="#8c8f97" fill-opacity="0.28"/>
+    <rect x="338" y="125" width="19" height="21" rx="3" fill="url(#bar-std-light)" fill-opacity="0.58"/>
+    <rect x="366" y="123" width="19" height="23" rx="3" fill="url(#bar-std-light)" fill-opacity="0.6"/>
+    <rect x="394" y="126" width="19" height="20" rx="3" fill="url(#bar-std-light)" fill-opacity="0.57"/>
+    <rect x="422" y="120" width="19" height="26" rx="3" fill="url(#bar-std-light)" fill-opacity="0.62"/>
+    <rect x="450" y="132" width="19" height="14" rx="3" fill="url(#bar-peak-light)" fill-opacity="1.0"/>
   </g>
 
   <text x="30" y="165" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="1" fill="#60636b">16 WEEKS AGO</text>
@@ -64,21 +64,21 @@
 
   <rect x="524" y="52" width="326" height="10" rx="5" fill="#eaeae7"/>
   <g clip-path="url(#lang-bar-light)">
-      <rect x="524.0" y="52" width="172.5" height="10" fill="#16171a"/>
-      <rect x="696.5" y="52" width="87.7" height="10" fill="#5c6069"/>
-      <line x1="696.5" y1="52" x2="696.5" y2="62" stroke="#fafafa" stroke-width="2"/>
-      <rect x="784.1" y="52" width="33.3" height="10" fill="#9498a2"/>
-      <line x1="784.1" y1="52" x2="784.1" y2="62" stroke="#fafafa" stroke-width="2"/>
-      <rect x="817.4" y="52" width="32.6" height="10" fill="#c8cbd2"/>
-      <line x1="817.4" y1="52" x2="817.4" y2="62" stroke="#fafafa" stroke-width="2"/>
+      <rect x="524.0" y="52" width="178.0" height="10" fill="#16171a"/>
+      <rect x="702.0" y="52" width="79.5" height="10" fill="#5c6069"/>
+      <line x1="702.0" y1="52" x2="702.0" y2="62" stroke="#fafafa" stroke-width="2"/>
+      <rect x="781.5" y="52" width="37.2" height="10" fill="#9498a2"/>
+      <line x1="781.5" y1="52" x2="781.5" y2="62" stroke="#fafafa" stroke-width="2"/>
+      <rect x="818.7" y="52" width="31.3" height="10" fill="#c8cbd2"/>
+      <line x1="818.7" y1="52" x2="818.7" y2="62" stroke="#fafafa" stroke-width="2"/>
   </g>
 
-  <circle cx="528" cy="90.5" r="4" fill="#16171a" stroke="#bebec2" stroke-width="0.6"/><text x="539" y="94" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#323439">Rust</text><text x="676" y="94" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#111113">52.9%</text>
-  <circle cx="702" cy="90.5" r="4" fill="#5c6069" stroke="#bebec2" stroke-width="0.6"/><text x="713" y="94" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#323439">QML</text><text x="850" y="94" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#111113">26.9%</text>
-  <circle cx="528" cy="118.5" r="4" fill="#9498a2" stroke="#bebec2" stroke-width="0.6"/><text x="539" y="122" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#323439">Python</text><text x="676" y="122" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#111113">10.2%</text>
-  <circle cx="702" cy="118.5" r="4" fill="#c8cbd2" stroke="#bebec2" stroke-width="0.6"/><text x="713" y="122" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#323439">Other</text><text x="850" y="122" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#111113">10.0%</text>
+  <circle cx="528" cy="90.5" r="4" fill="#16171a" stroke="#bebec2" stroke-width="0.6"/><text x="539" y="94" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#323439">Rust</text><text x="676" y="94" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#111113">54.6%</text>
+  <circle cx="702" cy="90.5" r="4" fill="#5c6069" stroke="#bebec2" stroke-width="0.6"/><text x="713" y="94" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#323439">QML</text><text x="850" y="94" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#111113">24.4%</text>
+  <circle cx="528" cy="118.5" r="4" fill="#9498a2" stroke="#bebec2" stroke-width="0.6"/><text x="539" y="122" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#323439">Python</text><text x="676" y="122" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#111113">11.4%</text>
+  <circle cx="702" cy="118.5" r="4" fill="#c8cbd2" stroke="#bebec2" stroke-width="0.6"/><text x="713" y="122" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#323439">Other</text><text x="850" y="122" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#111113">9.6%</text>
 
   <line x1="524" y1="144" x2="850" y2="144" stroke="#dcdcd9" stroke-width="1"/>
   <text x="524" y="165" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.8" fill="#60636b">ORGS: totaldrop-app · Kastamonu</text>
-  <text x="850" y="165" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.8" fill="#8c8f97">SYNC 2026-12-06</text>
+  <text x="850" y="165" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.8" fill="#8c8f97">SYNC 2026-12-07</text>
 </svg>
