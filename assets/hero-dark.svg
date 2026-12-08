@@ -65,7 +65,7 @@
   <line x1="574" y1="154" x2="846" y2="154" stroke="#272a31" stroke-width="1"/>
 
   <text x="574" y="170" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#8a8f99">SHIPPING PULSE (12M)</text>
-  <text x="574" y="188" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f5f6f8">4,187 contributions · 669 PRs</text>
+  <text x="574" y="188" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f5f6f8">4,208 contributions · 676 PRs</text>
 
   <!-- Bottom hairline + focus scale -->
   <line x1="34" y1="198" x2="846" y2="198" stroke="#272a31" stroke-width="1"/>
