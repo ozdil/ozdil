@@ -24,8 +24,8 @@
   <text x="30" y="29" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#60636b">16-WEEK SHIPPING CADENCE</text>
   <text x="469" y="29" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1" fill="#111113">PEAK 739 / WK</text>
 
-  <text x="30" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.6" fill="#111113">4,208<tspan dx="8" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0" fill="#60636b">contributions / 12m</tspan></text>
-  <text x="469" y="59" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#323439">1,201 commits · 676 PRs</text>
+  <text x="30" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.6" fill="#111113">4,222<tspan dx="8" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0" fill="#60636b">contributions / 12m</tspan></text>
+  <text x="469" y="59" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#323439">1,202 commits · 681 PRs</text>
 
   <!-- Subtle histogram reference lines -->
   <line x1="30" y1="84" x2="469" y2="84" stroke="#e5e5e2" stroke-width="1" stroke-dasharray="2 4"/>
@@ -48,7 +48,7 @@
     <rect x="366" y="123" width="19" height="23" rx="3" fill="url(#bar-std-light)" fill-opacity="0.6"/>
     <rect x="394" y="126" width="19" height="20" rx="3" fill="url(#bar-std-light)" fill-opacity="0.57"/>
     <rect x="422" y="120" width="19" height="26" rx="3" fill="url(#bar-std-light)" fill-opacity="0.62"/>
-    <rect x="450" y="130" width="19" height="16" rx="3" fill="url(#bar-peak-light)" fill-opacity="1.0"/>
+    <rect x="450" y="129" width="19" height="17" rx="3" fill="url(#bar-peak-light)" fill-opacity="1.0"/>
   </g>
 
   <text x="30" y="165" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="1" fill="#60636b">16 WEEKS AGO</text>
@@ -80,5 +80,5 @@
 
   <line x1="524" y1="144" x2="850" y2="144" stroke="#dcdcd9" stroke-width="1"/>
   <text x="524" y="165" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.8" fill="#60636b">ORGS: totaldrop-app · Kastamonu</text>
-  <text x="850" y="165" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.8" fill="#8c8f97">SYNC 2026-12-08</text>
+  <text x="850" y="165" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.8" fill="#8c8f97">SYNC 2026-12-09</text>
 </svg>
