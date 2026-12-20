@@ -3,15 +3,15 @@
   "languages": [
     {
       "name": "Rust",
-      "pct": 54.2
+      "pct": 54.5
     },
     {
       "name": "QML",
-      "pct": 24.5
+      "pct": 24.3
     },
     {
       "name": "Python",
-      "pct": 11.7
+      "pct": 11.6
     },
     {
       "name": "Other",
@@ -22,17 +22,16 @@
     "omablock": "v1.5.0",
     "omanotes": "v1.4.0",
     "omarank": "v1.2.0",
-    "omastudio": "v3.4.5",
+    "omastudio": "v3.4.6",
     "quicknews": "v0.2.3",
     "security_sentinel": "v1.4.0",
     "totaldrop_linux": "0.3.0-beta.7"
   },
-  "total_commits": 1420,
-  "total_contributions": 4542,
-  "total_prs": 762,
-  "updated_utc": "2026-12-19",
+  "total_commits": 1478,
+  "total_contributions": 4628,
+  "total_prs": 774,
+  "updated_utc": "2026-12-20",
   "weekly_16": [
-    117,
     243,
     189,
     100,
@@ -43,10 +42,11 @@
     739,
     285,
     251,
-    296,
+    298,
     238,
     342,
-    311,
-    149
+    326,
+    206,
+    12
   ]
 }
