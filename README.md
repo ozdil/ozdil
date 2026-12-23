@@ -29,7 +29,7 @@
 
 #### [TotalDrop](https://totaldrop.app)
 
-<a href="https://totaldrop.app"><img src="https://raw.githubusercontent.com/totaldrop-app/totaldrop/main/docs/assets/linux.png" alt="TotalDrop native Qt 6 client on Omarchy Linux" width="100%"></a>
+<a href="https://totaldrop.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/totaldrop-app/totaldrop/main/site/public/brand/files/totaldrop-press-card-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/totaldrop-app/totaldrop/main/site/public/brand/files/totaldrop-press-card-light.png"><img src="https://raw.githubusercontent.com/totaldrop-app/totaldrop/main/site/public/brand/files/totaldrop-press-card-dark.png" alt="TotalDrop — post-quantum E2EE file and text transfer" width="100%"></picture></a>
 
 Send any file device to device using a short code (`7-harbor-rocket`) or QR — no account, no email, no tracking. Secured end to end with **CPace**, **Noise XXpsk3**, and post-quantum **ML-KEM-768**, backed by Tamarin Prover formal models (6 models, 61 lemmas) across 11 modular repositories and 53 sub-platform targets in 35 languages.
 
