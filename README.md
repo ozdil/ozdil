@@ -10,7 +10,7 @@
 
 <br>
 
-**[ozanozdil.com](https://ozanozdil.com)** &nbsp;·&nbsp; **[totaldrop.app](https://totaldrop.app)** &nbsp;·&nbsp; **[fosswire.org](https://fosswire.org)** &nbsp;·&nbsp; [X](https://x.com/ozanozdil) &nbsp;·&nbsp; [TikTok](https://www.tiktok.com/@ozanozdil) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/ozanozdil) &nbsp;·&nbsp; [GitHub Sponsors](https://github.com/sponsors/ozdil) &nbsp;·&nbsp; [ozan@pm.me](mailto:ozan@pm.me)
+**[ozanozdil.com](https://ozanozdil.com)** &nbsp;·&nbsp; **[totaldrop.app](https://totaldrop.app)** &nbsp;·&nbsp; **[fosswire.org](https://fosswire.org)** &nbsp;·&nbsp; **[taqva.app](https://taqva.app)** &nbsp;·&nbsp; [X](https://x.com/ozanozdil) &nbsp;·&nbsp; [TikTok](https://www.tiktok.com/@ozanozdil) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/ozanozdil) &nbsp;·&nbsp; [GitHub Sponsors](https://github.com/sponsors/ozdil) &nbsp;·&nbsp; [ozan@pm.me](mailto:ozan@pm.me)
 
 </div>
 
@@ -19,9 +19,8 @@
 ### Flagship Projects
 
 <p align="center">
-  <a href="https://totaldrop.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-totaldrop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-totaldrop-light.svg"><img src="./assets/card-totaldrop-dark.svg" alt="TotalDrop — Post-quantum E2EE file transfer" width="32.4%"></picture></a>
-  <a href="https://github.com/ozdil/omarchy-omastudio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-omastudio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-omastudio-light.svg"><img src="./assets/card-omastudio-dark.svg" alt="OmaStudio — 16-bit medium-format RAW editor" width="32.4%"></picture></a>
-  <a href="https://fosswire.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fosswire-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-fosswire-light.svg"><img src="./assets/card-fosswire-dark.svg" alt="FOSSWire — Open-source and hardware newswire" width="32.4%"></picture></a>
+  <a href="https://totaldrop.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-totaldrop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-totaldrop-light.svg"><img src="./assets/card-totaldrop-dark.svg" alt="TotalDrop — Post-quantum E2EE file transfer" width="49%"></picture></a>&nbsp;<a href="https://github.com/ozdil/omarchy-omastudio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-omastudio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-omastudio-light.svg"><img src="./assets/card-omastudio-dark.svg" alt="OmaStudio — 16-bit medium-format RAW editor" width="49%"></picture></a><br>
+  <a href="https://fosswire.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fosswire-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-fosswire-light.svg"><img src="./assets/card-fosswire-dark.svg" alt="FOSSWire — Open-source and hardware newswire" width="49%"></picture></a>&nbsp;<a href="https://taqva.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-taqva-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-taqva-light.svg"><img src="./assets/card-taqva-dark.svg" alt="Taqva — Privacy-first prayer and Quran companion" width="49%"></picture></a>
 </p>
 
 <table>
@@ -56,6 +55,8 @@ Non-destructive 16-bit medium-format RAW editor for Omarchy Linux (`x86_64` and 
 </table>
 
 > **[FOSSWire](https://fosswire.org)** — Ad-free, tracker-free newswire for Linux, open hardware, RISC-V, and security from upstream sources. Read on the web, in the Omarchy top bar via [omarchy-fosswire](https://github.com/ozdil/omarchy-fosswire) (17 UI languages), or in any terminal: `curl https://fosswire.org`
+
+> **[Taqva](https://taqva.app)** — Privacy-first prayer times & Quran companion with Diyanet accuracy, offline packs, and 52 languages (6 RTL) — zero ads, zero tracking. Currently in closed beta (`AGPL-3.0-or-later` open-source release planned after v1.0). Explore the [Roadmap](https://taqva.app/roadmap), [Updates](https://taqva.app/updates), or [Support](https://taqva.app/support).
 
 ---
 
@@ -118,7 +119,8 @@ Kastamonu'da yaşayan bir geliştirici ve fotoğrafçıyım. Arch Linux tabanlı
 - **[TotalDrop](https://totaldrop.app):** Kısa bir kodla, hesap açmadan, cihazdan cihaza uçtan uca kuantum sonrası şifreli (`CPace` + `Noise XXpsk3` + `ML-KEM-768`) dosya aktarımı. Ücretsiz, açık kaynak ve bağışlarla destekleniyor.
 - **[OmaStudio](https://github.com/ozdil/omarchy-omastudio):** Kendi Rust + Vulkan motoruyla çalışan, 16-bit orta format RAW fotoğraf düzenleyicisi (`x86_64` ve `ARM64`, 10-bit HDR, 50 dil, yerel yapay zekâ ve MCP desteği).
 - **[FOSSWire](https://fosswire.org):** Linux, açık donanım, RISC-V ve güvenlik haberlerini doğrudan kaynağından sunan, reklamsız ve izleyicisiz açık kaynak haber akışı (`curl https://fosswire.org`).
+- **[Taqva](https://taqva.app):** Diyanet hassasiyeti, çevrimdışı paketler ve 52 dil (6 RTL) desteğiyle reklamsız, izleyicisiz ve gizlilik odaklı namaz vakti ve Kur'an uygulaması. Şu an kapalı betada; v1.0 sonrasında `AGPL-3.0-or-later` lisansıyla açık kaynak olarak yayımlanması planlanıyor.
 
-Türkçe teknik yazılarım ve orta format fotoğraf albümlerim [ozanozdil.com](https://ozanozdil.com) adresinde. Tüm projeler ücretsiz ve açık kaynaktır; [GitHub Sponsors](https://github.com/sponsors/ozdil) üzerinden bakımlarına destek olabilirsiniz. İletişim: [ozan@pm.me](mailto:ozan@pm.me)
+Türkçe teknik yazılarım ve orta format fotoğraf albümlerim [ozanozdil.com](https://ozanozdil.com) adresinde. Tüm projeler ücretsizdir ve Taqva dışındakiler hâlihazırda açık kaynaktır (Taqva'nın açık kaynak geçişi v1.0 sonrası planlanıyor); [GitHub Sponsors](https://github.com/sponsors/ozdil) üzerinden bakımlarına destek olabilirsiniz. İletişim: [ozan@pm.me](mailto:ozan@pm.me)
 
 </details>

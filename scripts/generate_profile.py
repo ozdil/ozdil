@@ -355,11 +355,11 @@ def render_hero(theme_name: str, m: dict[str, Any]) -> str:
 
   <!-- Right studio readout panel -->
   <text x="574" y="74" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="{t["ink_muted"]}">FLAGSHIP WORK</text>
-  <text x="574" y="93" font-family="{FONT_MONO}" font-size="11.5" font-weight="600" fill="{t["ink_primary"]}">TotalDrop · OmaStudio · FOSSWire</text>
+  <text x="574" y="93" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" fill="{t["ink_primary"]}">TotalDrop · OmaStudio · FOSSWire · Taqva</text>
   <line x1="574" y1="106" x2="846" y2="106" stroke="{t["border"]}" stroke-width="1"/>
 
   <text x="574" y="122" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="{t["ink_muted"]}">CORE STACK</text>
-  <text x="574" y="141" font-family="{FONT_MONO}" font-size="11.5" font-weight="600" fill="{t["ink_primary"]}">Rust · Qt 6 / QML · Vulkan · Astro</text>
+  <text x="574" y="141" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" fill="{t["ink_primary"]}">Rust · Qt 6 · Vulkan · Flutter · Astro</text>
   <line x1="574" y1="154" x2="846" y2="154" stroke="{t["border"]}" stroke-width="1"/>
 
   <text x="574" y="170" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="{t["ink_muted"]}">SHIPPING PULSE (12M)</text>
@@ -381,23 +381,22 @@ def render_flagship_card(
     slug: str,
     title: str,
     badge: str,
-    line1: str,
-    line2: str,
+    summary: str,
     spec1: str,
     spec2: str,
     icon_svg: str,
 ) -> str:
     t = THEMES[theme_name]
     badge_w = max(76, round(len(badge) * 7.2 + 24))
-    badge_x = 264 - badge_w
+    badge_x = 412 - badge_w
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="284" height="190" viewBox="0 0 284 190" role="img" aria-label="{esc(title)} — {esc(line1)} {esc(line2)}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="432" height="128" viewBox="0 0 432 128" role="img" aria-label="{esc(title)} — {esc(summary)}">
   <defs>
     <linearGradient id="card-bg-{slug}-{theme_name}" x1="0" y1="0" x2="0.8" y2="1">
       <stop offset="0%" stop-color="{t["surface"]}"/>
       <stop offset="100%" stop-color="{t["surface_end"]}"/>
     </linearGradient>
-    <radialGradient id="card-glow-{slug}-{theme_name}" cx="16%" cy="16%" r="58%">
+    <radialGradient id="card-glow-{slug}-{theme_name}" cx="12%" cy="18%" r="54%">
       <stop offset="0%" stop-color="{t["glow"]}" stop-opacity="{t["glow_opacity"]}"/>
       <stop offset="100%" stop-color="{t["glow"]}" stop-opacity="0"/>
     </radialGradient>
@@ -411,34 +410,33 @@ def render_flagship_card(
       <stop offset="100%" stop-color="{t["bg"]}"/>
     </linearGradient>
     <clipPath id="card-clip-{slug}-{theme_name}">
-      <rect x="0.5" y="0.5" width="283" height="189" rx="12"/>
+      <rect x="0.5" y="0.5" width="431" height="127" rx="12"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#card-clip-{slug}-{theme_name})">
-    <rect x="0" y="0" width="284" height="190" fill="url(#card-bg-{slug}-{theme_name})"/>
-    <rect x="0" y="0" width="284" height="190" fill="url(#card-glow-{slug}-{theme_name})"/>
-    <rect x="0" y="0" width="284" height="2.5" fill="url(#card-rail-{slug}-{theme_name})"/>
+    <rect x="0" y="0" width="432" height="128" fill="url(#card-bg-{slug}-{theme_name})"/>
+    <rect x="0" y="0" width="432" height="128" fill="url(#card-glow-{slug}-{theme_name})"/>
+    <rect x="0" y="0" width="432" height="2.5" fill="url(#card-rail-{slug}-{theme_name})"/>
   </g>
-  <rect x="0.5" y="0.5" width="283" height="189" rx="12" fill="none" stroke="{t["border"]}" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="431" height="127" rx="12" fill="none" stroke="{t["border"]}" stroke-width="1"/>
 
   <!-- Official monochrome vector mark -->
-  <rect x="20" y="20" width="34" height="34" rx="8" fill="url(#icon-bg-{slug}-{theme_name})" stroke="{t["border_strong"]}" stroke-width="1"/>
+  <rect x="20" y="18" width="34" height="34" rx="8" fill="url(#icon-bg-{slug}-{theme_name})" stroke="{t["border_strong"]}" stroke-width="1"/>
   {icon_svg}
 
-  <!-- Live status / version pill -->
-  <rect x="{badge_x}" y="25" width="{badge_w}" height="22" rx="6" fill="{t["surface_alt"]}" stroke="{t["border"]}" stroke-width="1"/>
-  <text x="{badge_x + badge_w / 2:.1f}" y="39.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{t["ink_primary"]}">{esc(badge)}</text>
+  <!-- Title & live status / version pill -->
+  <text x="66" y="41.5" font-family="{FONT_SANS}" font-size="18.5" font-weight="700" letter-spacing="-0.3" fill="{t["ink_primary"]}">{esc(title)}</text>
+  <rect x="{badge_x}" y="24" width="{badge_w}" height="22" rx="6" fill="{t["surface_alt"]}" stroke="{t["border"]}" stroke-width="1"/>
+  <text x="{badge_x + badge_w / 2:.1f}" y="38.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{t["ink_primary"]}">{esc(badge)}</text>
 
-  <!-- Title & concise editorial summary -->
-  <text x="20" y="84" font-family="{FONT_SANS}" font-size="18.5" font-weight="700" letter-spacing="-0.3" fill="{t["ink_primary"]}">{esc(title)}</text>
-  <text x="20" y="107" font-family="{FONT_SANS}" font-size="12.5" font-weight="400" fill="{t["ink_body"]}">{esc(line1)}</text>
-  <text x="20" y="125" font-family="{FONT_SANS}" font-size="12.5" font-weight="400" fill="{t["ink_body"]}">{esc(line2)}</text>
+  <!-- Concise single-line editorial summary -->
+  <text x="20" y="75" font-family="{FONT_SANS}" font-size="12.5" font-weight="400" fill="{t["ink_body"]}">{esc(summary)}</text>
 
   <!-- Spec footer -->
-  <line x1="20" y1="143" x2="264" y2="143" stroke="{t["border"]}" stroke-width="1"/>
-  <text x="20" y="160" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{t["ink_primary"]}">{esc(spec1)}</text>
-  <text x="20" y="176" font-family="{FONT_MONO}" font-size="9.5" font-weight="500" fill="{t["ink_muted"]}">{esc(spec2)}</text>
+  <line x1="20" y1="92" x2="412" y2="92" stroke="{t["border"]}" stroke-width="1"/>
+  <text x="20" y="111.5" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{t["ink_primary"]}">{esc(spec1)}</text>
+  <text x="412" y="111.5" text-anchor="end" font-family="{FONT_MONO}" font-size="9.5" font-weight="500" fill="{t["ink_muted"]}">{esc(spec2)}</text>
 </svg>
 '''
 
@@ -448,28 +446,38 @@ def render_flagship_cards(theme_name: str, m: dict[str, Any]) -> dict[str, str]:
     rel = m["releases"]
     mark_ink = t["accent"]
 
-    # Official TotalDrop teardrop path scaled into 34x34 box at (20, 20)
+    # Official TotalDrop teardrop path scaled into 34x34 box at (20, 18)
     td_icon = (
-        f'<g transform="translate(26.5, 26.5) scale(0.1875)">'
+        f'<g transform="translate(26.5, 24.5) scale(0.1875)">'
         f'<path fill="{mark_ink}" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>'
         f"</g>"
     )
-    # Official OmaStudio medium-format camera viewfinder mark scaled into 34x34 box at (20, 20)
+    # Official OmaStudio medium-format camera viewfinder mark scaled into 34x34 box at (20, 18)
     os_icon = (
-        f'<g transform="translate(25.2, 25.2) scale(0.092)" fill="none" stroke="{mark_ink}" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">'
+        f'<g transform="translate(25.2, 23.2) scale(0.092)" fill="none" stroke="{mark_ink}" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">'
         f'<rect x="38" y="69" width="180" height="128" rx="24"/>'
         f'<path d="M83 69l13-24h64l13 24"/>'
         f'<circle cx="128" cy="133" r="37"/>'
         f'<circle cx="187" cy="99" r="9" fill="{mark_ink}" stroke="none"/>'
         f"</g>"
     )
-    # Official FOSSWire wire-F with two nodes scaled into 34x34 box at (20, 20)
+    # Official FOSSWire wire-F with two nodes scaled into 34x34 box at (20, 18)
     fw_icon = (
-        f'<g transform="translate(24.5, 24.5) scale(0.049)" fill="none" stroke="{mark_ink}" stroke-width="48" stroke-linecap="round" stroke-linejoin="round">'
+        f'<g transform="translate(24.5, 22.5) scale(0.049)" fill="none" stroke="{mark_ink}" stroke-width="48" stroke-linecap="round" stroke-linejoin="round">'
         f'<path d="M176 392V144h150"/>'
         f'<path d="M176 262h96"/>'
         f'<circle cx="356" cy="144" r="32" fill="{t["surface_alt"]}" stroke="{mark_ink}" stroke-width="32"/>'
         f'<circle cx="302" cy="262" r="32" fill="{t["surface_alt"]}" stroke="{mark_ink}" stroke-width="32"/>'
+        f"</g>"
+    )
+    # Official Taqva Seljuk eight-point star with crescent & star scaled into 34x34 box at (20, 18)
+    tq_icon = (
+        f'<g transform="translate(37, 35) scale(0.056)">'
+        f'<rect x="-150" y="-150" width="300" height="300" rx="26" fill="none" stroke="{mark_ink}" stroke-width="24"/>'
+        f'<rect x="-150" y="-150" width="300" height="300" rx="26" transform="rotate(45)" fill="none" stroke="{mark_ink}" stroke-width="24"/>'
+        f'<circle r="118" fill="{t["surface_alt"]}" fill-opacity="0.7" stroke="{mark_ink}" stroke-width="8" stroke-opacity="0.45"/>'
+        f'<path d="M26 -64 A70 70 0 1 0 26 64 A54 54 0 1 1 26 -64 Z" fill="{mark_ink}"/>'
+        f'<polygon points="36,-18 43,-4 58,-2 47,8 50,22 36,14 22,22 25,8 14,-2 29,-4" fill="{mark_ink}"/>'
         f"</g>"
     )
 
@@ -479,8 +487,7 @@ def render_flagship_cards(theme_name: str, m: dict[str, Any]) -> dict[str, str]:
             slug="totaldrop",
             title="TotalDrop",
             badge=rel["totaldrop_linux"],
-            line1="Post-quantum E2EE file transfer",
-            line2="from any device, with no account.",
+            summary="Post-quantum E2EE file transfer from any device, no account.",
             spec1="CPace · Noise · ML-KEM-768",
             spec2="53 targets · 35 langs · GPL / MIT",
             icon_svg=td_icon,
@@ -490,8 +497,7 @@ def render_flagship_cards(theme_name: str, m: dict[str, Any]) -> dict[str, str]:
             slug="omastudio",
             title="OmaStudio",
             badge=rel["omastudio"],
-            line1="16-bit medium-format RAW editor",
-            line2="on Rust + zero-copy Vulkan.",
+            summary="16-bit medium-format RAW editor on Rust + zero-copy Vulkan.",
             spec1="Fujifilm GFX · Hasselblad · HDR",
             spec2="x86_64 & ARM64 · 50 langs · MIT",
             icon_svg=os_icon,
@@ -501,11 +507,20 @@ def render_flagship_cards(theme_name: str, m: dict[str, Any]) -> dict[str, str]:
             slug="fosswire",
             title="FOSSWire",
             badge="LIVE · 0 ADS",
-            line1="Open-source & hardware newswire",
-            line2="straight from upstream sources.",
+            summary="Open-source & hardware newswire from upstream sources.",
             spec1="$ curl https://fosswire.org",
             spec2="Astro · Cloudflare · Omarchy",
             icon_svg=fw_icon,
+        ),
+        f"card-taqva-{theme_name}.svg": render_flagship_card(
+            theme_name=theme_name,
+            slug="taqva",
+            title="Taqva",
+            badge="BETA · 0 ADS",
+            summary="Privacy-first prayer & Quran app with Diyanet accuracy.",
+            spec1="52 langs (6 RTL) · 0 tracking",
+            spec2="Flutter · Cloudflare · taqva.app",
+            icon_svg=tq_icon,
         ),
     }
 
