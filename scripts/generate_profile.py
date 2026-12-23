@@ -275,32 +275,30 @@ def fetch_live_metrics(token: str) -> dict[str, Any]:
 
 def render_hero(theme_name: str, m: dict[str, Any]) -> str:
     t = THEMES[theme_name]
-    contribs = f"{int(m['total_contributions']):,}"
-    prs = f"{int(m['total_prs']):,}"
 
-    # Medium-format lens focus scale ticks along bottom strip
+    # Subtle medium-format lens focus scale ticks along bottom strip
     ticks = []
-    for i in range(-10, 11):
+    for i in range(-8, 9):
         x = 440 + i * 10
         if i == 0:
             ticks.append(
-                f'<line x1="{x}" y1="207" x2="{x}" y2="221" stroke="{t["accent"]}" stroke-width="1.6" stroke-linecap="round"/>'
+                f'<line x1="{x}" y1="159" x2="{x}" y2="173" stroke="{t["accent"]}" stroke-width="1.5" stroke-linecap="round"/>'
             )
-        elif i % 5 == 0:
+        elif i % 4 == 0:
             ticks.append(
-                f'<line x1="{x}" y1="210" x2="{x}" y2="218" stroke="{t["ink_muted"]}" stroke-width="1.1" opacity="0.7"/>'
+                f'<line x1="{x}" y1="162" x2="{x}" y2="170" stroke="{t["ink_muted"]}" stroke-width="1" opacity="0.65"/>'
             )
         else:
             ticks.append(
-                f'<line x1="{x}" y1="212" x2="{x}" y2="216" stroke="{t["ink_subtle"]}" stroke-width="1" opacity="0.4"/>'
+                f'<line x1="{x}" y1="164" x2="{x}" y2="168" stroke="{t["ink_subtle"]}" stroke-width="1" opacity="0.38"/>'
             )
     ticks_svg = "\n    ".join(ticks)
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="880" height="232" viewBox="0 0 880 232" role="img" aria-label="Ozan Özdil — Linux, Open Source &amp; Medium Format Photography">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="880" height="184" viewBox="0 0 880 184" role="img" aria-label="Ozan Özdil — Systems &amp; Privacy Engineer, Medium-Format Photographer">
   <defs>
     <linearGradient id="hero-bg-{theme_name}" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="{t["bg"]}"/>
-      <stop offset="52%" stop-color="{t["bg_mid"]}"/>
+      <stop offset="55%" stop-color="{t["bg_mid"]}"/>
       <stop offset="100%" stop-color="{t["bg_end"]}"/>
     </linearGradient>
     <radialGradient id="hero-glow-{theme_name}" cx="78%" cy="14%" r="54%">
@@ -309,8 +307,8 @@ def render_hero(theme_name: str, m: dict[str, Any]) -> str:
     </radialGradient>
     <linearGradient id="hero-sheen-{theme_name}" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="{t["accent"]}" stop-opacity="0"/>
-      <stop offset="25%" stop-color="{t["accent"]}" stop-opacity="0.45"/>
-      <stop offset="55%" stop-color="{t["accent_mid"]}" stop-opacity="0.22"/>
+      <stop offset="28%" stop-color="{t["accent"]}" stop-opacity="0.42"/>
+      <stop offset="58%" stop-color="{t["accent_mid"]}" stop-opacity="0.20"/>
       <stop offset="100%" stop-color="{t["accent"]}" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="hero-title-{theme_name}" x1="0" y1="0" x2="1" y2="0.6">
@@ -318,60 +316,52 @@ def render_hero(theme_name: str, m: dict[str, Any]) -> str:
       <stop offset="100%" stop-color="{t["accent_mid"]}"/>
     </linearGradient>
     <clipPath id="hero-clip-{theme_name}">
-      <rect x="0.5" y="0.5" width="879" height="231" rx="14"/>
+      <rect x="0.5" y="0.5" width="879" height="183" rx="14"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#hero-clip-{theme_name})">
-    <rect x="0" y="0" width="880" height="232" fill="url(#hero-bg-{theme_name})"/>
-    <rect x="0" y="0" width="880" height="232" fill="url(#hero-glow-{theme_name})"/>
+    <rect x="0" y="0" width="880" height="184" fill="url(#hero-bg-{theme_name})"/>
+    <rect x="0" y="0" width="880" height="184" fill="url(#hero-glow-{theme_name})"/>
     <rect x="0" y="0" width="880" height="2" fill="url(#hero-sheen-{theme_name})"/>
   </g>
-  <rect x="0.5" y="0.5" width="879" height="231" rx="14" fill="none" stroke="{t["border"]}" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="879" height="183" rx="14" fill="none" stroke="{t["border"]}" stroke-width="1"/>
 
-  <!-- Medium-format viewfinder corner registration marks -->
-  <g fill="none" stroke="{t["accent_mid"]}" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="square">
+  <!-- Subtle medium-format viewfinder corner marks -->
+  <g fill="none" stroke="{t["accent_mid"]}" stroke-width="1.2" stroke-opacity="0.55" stroke-linecap="square">
     <path d="M14 23 V14 H23"/>
     <path d="M857 14 H866 V23"/>
-    <path d="M14 209 V218 H23"/>
-    <path d="M857 218 H866 V209"/>
+    <path d="M14 161 V170 H23"/>
+    <path d="M857 170 H866 V161"/>
   </g>
 
-  <!-- Top metadata bar -->
-  <circle cx="36" cy="24" r="3" fill="{t["accent"]}"/>
-  <text x="48" y="27.5" font-family="{FONT_MONO}" font-size="10" font-weight="500" letter-spacing="1.2" fill="{t["ink_muted"]}">KASTAMONU, TÜRKİYE  ·  41.38° N  33.78° E</text>
-  <text x="846" y="27.5" text-anchor="end" font-family="{FONT_MONO}" font-size="10" font-weight="500" letter-spacing="1.2" fill="{t["ink_muted"]}">LINUX  ·  OPEN SOURCE  ·  MEDIUM FORMAT</text>
-  <line x1="34" y1="42" x2="846" y2="42" stroke="{t["border"]}" stroke-width="1"/>
-
   <!-- Left editorial identity -->
-  <text x="34" y="96" font-family="{FONT_SANS}" font-size="36" font-weight="700" letter-spacing="-0.8" fill="url(#hero-title-{theme_name})">Ozan Özdil<tspan dx="14" font-family="{FONT_MONO}" font-size="13.5" font-weight="500" letter-spacing="0.2" fill="{t["ink_muted"]}">@ozdil</tspan></text>
+  <text x="36" y="72" font-family="{FONT_SANS}" font-size="36" font-weight="700" letter-spacing="-0.8" fill="url(#hero-title-{theme_name})">Ozan Özdil<tspan dx="12" font-family="{FONT_MONO}" font-size="13" font-weight="500" letter-spacing="0.2" fill="{t["ink_muted"]}">@ozdil</tspan></text>
 
-  <text x="34" y="128" font-family="{FONT_SANS}" font-size="14" font-weight="400" fill="{t["ink_body"]}">Developer and photographer crafting native Linux tools for</text>
-  <text x="34" y="150" font-family="{FONT_SANS}" font-size="14" font-weight="400" fill="{t["ink_body"]}">Omarchy in Rust and Qt 6, post-quantum open-source software,</text>
-  <text x="34" y="172" font-family="{FONT_SANS}" font-size="14" font-weight="400" fill="{t["ink_body"]}">and medium-format photography of the Western Black Sea.</text>
+  <text x="36" y="103" font-family="{FONT_SANS}" font-size="14" font-weight="400" fill="{t["ink_body"]}">Systems &amp; privacy engineer · Medium-format photographer.</text>
+  <text x="36" y="125" font-family="{FONT_SANS}" font-size="14" font-weight="400" fill="{t["ink_muted"]}">Native Linux tools, post-quantum software &amp; mobile apps from Kastamonu.</text>
 
   <!-- Vertical divider -->
-  <line x1="550" y1="58" x2="550" y2="184" stroke="{t["border"]}" stroke-width="1"/>
+  <line x1="566" y1="34" x2="566" y2="136" stroke="{t["border"]}" stroke-width="1"/>
 
-  <!-- Right studio readout panel -->
-  <text x="574" y="74" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="{t["ink_muted"]}">FLAGSHIP WORK</text>
-  <text x="574" y="93" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" fill="{t["ink_primary"]}">TotalDrop · OmaStudio · FOSSWire · Taqva</text>
-  <line x1="574" y1="106" x2="846" y2="106" stroke="{t["border"]}" stroke-width="1"/>
+  <!-- Right studio index (non-redundant with telemetry & cards) -->
+  <text x="590" y="47" font-family="{FONT_MONO}" font-size="9" font-weight="600" letter-spacing="1.4" fill="{t["ink_muted"]}">FOCUS</text>
+  <text x="590" y="64" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" fill="{t["ink_primary"]}">Privacy · Native Linux · Photography</text>
+  <line x1="590" y1="76" x2="844" y2="76" stroke="{t["border"]}" stroke-width="1"/>
 
-  <text x="574" y="122" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="{t["ink_muted"]}">CORE STACK</text>
-  <text x="574" y="141" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" fill="{t["ink_primary"]}">Rust · Qt 6 · Vulkan · Flutter · Astro</text>
-  <line x1="574" y1="154" x2="846" y2="154" stroke="{t["border"]}" stroke-width="1"/>
+  <text x="590" y="92" font-family="{FONT_MONO}" font-size="9" font-weight="600" letter-spacing="1.4" fill="{t["ink_muted"]}">STACK</text>
+  <text x="590" y="109" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" fill="{t["ink_primary"]}">Rust · Qt 6 · Vulkan · Flutter · Astro</text>
+  <line x1="590" y1="121" x2="844" y2="121" stroke="{t["border"]}" stroke-width="1"/>
 
-  <text x="574" y="170" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="{t["ink_muted"]}">SHIPPING PULSE (12M)</text>
-  <text x="574" y="188" font-family="{FONT_MONO}" font-size="11.5" font-weight="600" fill="{t["ink_primary"]}">{esc(contribs)} contributions · {esc(prs)} PRs</text>
+  <text x="590" y="136" font-family="{FONT_MONO}" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="{t["ink_muted"]}">41.38° N  33.78° E  ·  KASTAMONU, TR</text>
 
   <!-- Bottom hairline + focus scale -->
-  <line x1="34" y1="198" x2="846" y2="198" stroke="{t["border"]}" stroke-width="1"/>
-  <text x="34" y="218" font-family="{FONT_MONO}" font-size="9.5" font-weight="500" letter-spacing="1.2" fill="{t["ink_muted"]}">OZANOZDIL.COM</text>
+  <line x1="36" y1="150" x2="844" y2="150" stroke="{t["border"]}" stroke-width="1"/>
+  <text x="36" y="170" font-family="{FONT_MONO}" font-size="9" font-weight="500" letter-spacing="1.2" fill="{t["ink_muted"]}">OZANOZDIL.COM</text>
   <g>
     {ticks_svg}
   </g>
-  <text x="846" y="218" text-anchor="end" font-family="{FONT_MONO}" font-size="9.5" font-weight="500" letter-spacing="1.2" fill="{t["ink_muted"]}">TOTALDROP  ·  OMARCHY  ·  KASTAMONU</text>
+  <text x="844" y="170" text-anchor="end" font-family="{FONT_MONO}" font-size="9" font-weight="500" letter-spacing="1.2" fill="{t["ink_muted"]}">PRIVACY  ·  ZERO ADS</text>
 </svg>
 '''
 
@@ -446,10 +436,10 @@ def render_flagship_cards(theme_name: str, m: dict[str, Any]) -> dict[str, str]:
     rel = m["releases"]
     mark_ink = t["accent"]
 
-    # Official TotalDrop teardrop path scaled into 34x34 box at (20, 18)
+    # Official TotalDrop split-teardrop mark scaled into 34x34 box at (20, 18)
     td_icon = (
-        f'<g transform="translate(26.5, 24.5) scale(0.1875)">'
-        f'<path fill="{mark_ink}" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>'
+        f'<g transform="translate(22.72, 20.97) scale(0.255)">'
+        f'<path fill="{mark_ink}" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>'
         f"</g>"
     )
     # Official OmaStudio medium-format camera viewfinder mark scaled into 34x34 box at (20, 18)
@@ -690,11 +680,11 @@ def render_sponsor(theme_name: str) -> str:
   <rect x="0.5" y="0.5" width="879" height="77" rx="12" fill="url(#sp-bg-{theme_name})" stroke="{t["border"]}" stroke-width="1"/>
   <rect x="1.5" y="16" width="3" height="46" rx="1.5" fill="url(#sp-rail-{theme_name})"/>
 
-  <text x="28" y="34" font-family="{FONT_SANS}" font-size="14.5" font-weight="600" fill="{t["ink_primary"]}">Independent, ad-free, tracker-free open source</text>
-  <text x="28" y="55" font-family="{FONT_SANS}" font-size="12" font-weight="400" fill="{t["ink_muted"]}">Sponsorship funds hosting, CI builds, Linux test hardware, and TotalDrop&#39;s independent security audit.</text>
+  <text x="28" y="34" font-family="{FONT_SANS}" font-size="14.5" font-weight="600" fill="{t["ink_primary"]}">Independent, ad-free, privacy-first software</text>
+  <text x="28" y="55" font-family="{FONT_SANS}" font-size="12" font-weight="400" fill="{t["ink_muted"]}">Sponsorship funds hosting, CI builds, test hardware, and TotalDrop&#39;s independent security audit.</text>
 
   <rect x="684" y="21" width="168" height="36" rx="8" fill="url(#sp-btn-{theme_name})" stroke="{t["btn_border"]}" stroke-width="1"/>
-  <text x="768" y="43" text-anchor="middle" font-family="{FONT_MONO}" font-size="12" font-weight="600" fill="{btn_ink}">Sponsor @ozdil -&gt;</text>
+  <text x="768" y="43" text-anchor="middle" font-family="{FONT_MONO}" font-size="12" font-weight="600" fill="{btn_ink}">Sponsor @ozdil →</text>
 </svg>
 '''
 
