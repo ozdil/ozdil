@@ -38,7 +38,7 @@
 <a href="https://github.com/ozdil/omarchy-omastudio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ozdil/omarchy-omastudio/master/docs/images/main-essentials.webp"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ozdil/omarchy-omastudio/master/docs/images/theme-catppuccin-latte.webp"><img src="https://raw.githubusercontent.com/ozdil/omarchy-omastudio/master/docs/images/main-essentials.webp" alt="OmaStudio editing a medium-format RAW photograph on Omarchy Linux" width="100%"></picture></a>
 
 **[Showcase](https://ozdil.github.io/omarchy-omastudio/)** · [Source](https://github.com/ozdil/omarchy-omastudio) · [Releases](https://github.com/ozdil/omarchy-omastudio/releases/latest) · [Docs](https://github.com/ozdil/omarchy-omastudio/blob/master/docs/README.md)<br>
-<sub><!-- rel:omastudio --><code>v3.4.6</code><!-- /rel:omastudio --> · 16-bit Rust + Vulkan RAW · 10-bit HDR · MIT</sub>
+<sub><!-- rel:omastudio --><code>v3.4.7</code><!-- /rel:omastudio --> · 16-bit Rust + Vulkan RAW · 10-bit HDR · MIT</sub>
 
 </td>
 </tr>

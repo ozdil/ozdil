@@ -36,7 +36,7 @@
   <!-- Title & live status / version pill -->
   <text x="66" y="41.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.3" fill="#f5f6f8">OmaStudio</text>
   <rect x="336" y="24" width="76" height="22" rx="6" fill="#1f2229" stroke="#272a31" stroke-width="1"/>
-  <text x="374.0" y="38.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#f5f6f8">v3.4.6</text>
+  <text x="374.0" y="38.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#f5f6f8">v3.4.7</text>
 
   <!-- Concise single-line editorial summary -->
   <text x="20" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#c4c7ce">16-bit medium-format RAW editor on Rust + zero-copy Vulkan.</text>
