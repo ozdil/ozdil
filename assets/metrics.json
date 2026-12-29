@@ -1,21 +1,21 @@
 {
-  "active_public_repos": 23,
+  "active_public_repos": 22,
   "languages": [
     {
       "name": "Rust",
-      "pct": 47.4
+      "pct": 47.7
     },
     {
       "name": "QML",
-      "pct": 21.1
+      "pct": 21.3
     },
     {
       "name": "Python",
-      "pct": 10.1
+      "pct": 9.8
     },
     {
       "name": "Other",
-      "pct": 21.4
+      "pct": 21.2
     }
   ],
   "releases": {
@@ -28,9 +28,9 @@
     "totaldrop_linux": "0.3.0-beta.7"
   },
   "total_commits": 1870,
-  "total_contributions": 5864,
-  "total_prs": 962,
-  "updated_utc": "2026-12-28",
+  "total_contributions": 5899,
+  "total_prs": 963,
+  "updated_utc": "2026-12-29",
   "weekly_16": [
     189,
     100,
@@ -47,6 +47,6 @@
     367,
     309,
     816,
-    191
+    226
   ]
 }
