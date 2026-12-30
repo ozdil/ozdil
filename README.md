@@ -66,9 +66,9 @@
 
 | Project | Focus | Stack | Latest |
 | :--- | :--- | :--- | :--- |
-| **[Security Sentinel](https://github.com/ozdil/omarchy-security-sentinel)** | BadUSB guard, kernel integrity, CVE & DNS-leak panel | `Rust / QML` | <!-- rel:security_sentinel -->`v1.4.0`<!-- /rel:security_sentinel --> |
-| **[OmaBlock](https://github.com/ozdil/omarchy-omablock)** | System-wide ad/tracker blocker & DNS/hosts shield | `Rust` | <!-- rel:omablock -->`v1.5.0`<!-- /rel:omablock --> |
-| **[OmaNotes](https://github.com/ozdil/omarchy-omanotes)** | Zero-knowledge E2EE notes (Argon2id v2) | `Rust` | <!-- rel:omanotes -->`v1.4.0`<!-- /rel:omanotes --> |
+| **[Security Sentinel](https://github.com/ozdil/omarchy-security-sentinel)** | BadUSB guard, kernel integrity, CVE & DNS-leak panel | `Rust / QML` | <!-- rel:security_sentinel -->`v2.0.0`<!-- /rel:security_sentinel --> |
+| **[OmaBlock](https://github.com/ozdil/omarchy-omablock)** | System-wide ad/tracker blocker & DNS/hosts shield | `Rust` | <!-- rel:omablock -->`v2.0.0`<!-- /rel:omablock --> |
+| **[OmaNotes](https://github.com/ozdil/omarchy-omanotes)** | Zero-knowledge E2EE notes (Argon2id v2) | `Rust` | <!-- rel:omanotes -->`v1.5.0`<!-- /rel:omanotes --> |
 | **[QuickNews](https://github.com/ozdil/quicknews)** | Ad-free RSS/Atom reader with optional local AI | `Rust` | <!-- rel:quicknews -->`v0.2.3`<!-- /rel:quicknews --> |
 | **[OmaRank](https://github.com/ozdil/omarchy-omarank)** · **[OmaStat](https://github.com/ozdil/omastat)** | Kernel benchmarks & privacy-preserving survey hub | `Rust / JS` | <!-- rel:omarank -->`v1.2.0`<!-- /rel:omarank --> |
 | **[NetRadar](https://github.com/ozdil/omarchy-netradar)** · **[FOSSWire](https://github.com/ozdil/omarchy-fosswire)** | Local LAN radar & live top-bar news panel | `QML` | `active` |
